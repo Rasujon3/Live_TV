@@ -41,7 +41,7 @@
   <div class="video-wrapper">
     <div class="video-container">
       <iframe 
-        src="https://www.youtube.com/embed/MconzLpp4IM" 
+        src="https://www.youtube.com/embed/A7wWbGru15I" 
         frameborder="0" 
         allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
         allowfullscreen>
